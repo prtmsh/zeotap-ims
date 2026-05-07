@@ -1,0 +1,58 @@
+[
+  {
+    "component_id": "RDBMS_PRIMARY_01",
+    "component_class": "RDBMS",
+    "severity": "P0",
+    "message": "connection pool exhausted",
+    "metric": "connections_dropped",
+    "value": 312
+  },
+  {
+    "component_id": "RDBMS_PRIMARY_01",
+    "component_class": "RDBMS",
+    "severity": "P0",
+    "message": "lock_timeout exceeded",
+    "metric": "lock_wait_ms",
+    "value": 12000
+  },
+  {
+    "component_id": "MCP_HOST_03",
+    "component_class": "MCP_HOST",
+    "severity": "P1",
+    "message": "tool dispatch timeout",
+    "metric": "p99_latency_ms",
+    "value": 4200
+  },
+  {
+    "component_id": "CACHE_CLUSTER_01",
+    "component_class": "CACHE",
+    "severity": "P2",
+    "message": "GET p99 elevated",
+    "metric": "get_p99_ms",
+    "value": 96
+  },
+  {
+    "component_id": "KAFKA_QUEUE_INGEST",
+    "component_class": "QUEUE",
+    "severity": "P1",
+    "message": "consumer lag growing",
+    "metric": "consumer_lag",
+    "value": 142000
+  },
+  {
+    "component_id": "MONGO_SHARD_A",
+    "component_class": "NOSQL",
+    "severity": "P0",
+    "message": "primary unreachable",
+    "metric": "election_in_progress",
+    "value": 1
+  },
+  {
+    "component_id": "API_CHECKOUT",
+    "component_class": "API",
+    "severity": "P1",
+    "message": "5xx rate elevated",
+    "metric": "5xx_per_min",
+    "value": 87
+  }
+]
